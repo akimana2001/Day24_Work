@@ -4,8 +4,8 @@ public class Main {
 
     public static void main(String[] args) {
 
-        int num1 = 10;
-        int num2 = 5;
+        int num1 =30;
+        int num2 = 90;
 
         // Defining the operations as BiFunction lambdas
 
